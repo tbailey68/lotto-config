@@ -2,10 +2,10 @@
   "games": [
     {
       "name": "Powerball",
-      "jackpot": 20000000.0,
-      "cashValue": 8400000.0,
-      "nextDraw": "2026-12-12",
-      "lastUpdated": "2026-12-10T05:33:21Z"
+      "jackpot": 29000000.0,
+      "cashValue": 12400000.0,
+      "nextDraw": "2026-12-14",
+      "lastUpdated": "2026-12-13T05:34:30Z"
     },
     {
       "name": "Mega Millions",
