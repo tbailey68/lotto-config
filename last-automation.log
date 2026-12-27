@@ -1,306 +1,342 @@
-[2026-12-25 06:00:01,505] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 06:00:01,505] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 06:00:01,505] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 06:00:01,506] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 06:00:02,833] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 06:00:02,847] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 06:00:02,847] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 06:00:02,848] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 07:00:01,944] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 07:00:01,945] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 07:00:01,945] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 07:00:01,945] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 07:00:02,915] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 07:00:02,929] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 07:00:02,930] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 07:00:02,930] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 08:00:01,922] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 08:00:01,922] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 08:00:01,923] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 08:00:01,924] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 08:00:02,848] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 08:00:02,862] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 08:00:02,862] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 08:00:02,862] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 09:00:01,934] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 09:00:01,935] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 09:00:01,935] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 09:00:01,936] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 09:00:02,999] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 09:00:03,012] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 09:00:03,013] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 09:00:03,013] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 10:00:01,911] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 10:00:01,911] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 10:00:01,912] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 10:00:01,912] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 10:00:02,865] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 10:00:02,878] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 10:00:02,879] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 10:00:02,879] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 11:00:01,246] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 11:00:01,246] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 11:00:01,247] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 11:00:01,247] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 11:00:02,108] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 11:00:02,121] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 11:00:02,121] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 11:00:02,121] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 12:00:01,975] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 12:00:01,975] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 12:00:01,976] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 12:00:01,977] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 12:00:02,947] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 12:00:02,960] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 12:00:02,960] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 12:00:02,960] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 13:00:00,988] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 13:00:00,988] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 13:00:00,988] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 13:00:00,989] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 13:00:01,929] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 13:00:01,941] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 13:00:01,942] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 13:00:01,942] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 14:00:01,374] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 14:00:01,375] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 14:00:01,375] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 14:00:01,375] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 14:00:02,269] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 14:00:02,289] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 14:00:02,289] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 14:00:02,289] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 15:00:01,778] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 15:00:01,778] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 15:00:01,778] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 15:00:01,779] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 15:00:02,640] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 15:00:02,653] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 15:00:02,653] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 15:00:02,653] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 16:00:01,958] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 16:00:01,959] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 16:00:01,959] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 16:00:01,960] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 16:00:02,880] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 16:00:02,893] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 16:00:02,893] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 16:00:02,893] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 17:00:01,909] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 17:00:01,909] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 17:00:01,909] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 17:00:01,910] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 17:00:02,898] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 17:00:02,912] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 17:00:02,912] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 17:00:02,912] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 18:00:01,499] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 18:00:01,499] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
-[2026-12-25 18:00:01,499] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 18:00:01,500] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 18:00:02,514] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 18:00:02,527] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
-[2026-12-25 18:00:02,527] INFO Mega Millions: current (next draw 2026-12-25 at 8:00 PM has not happened yet; jackpot $90M below the $800M watch threshold)
-[2026-12-25 18:00:02,527] INFO No game is due or watching. Exiting before downloading anything.
-[2026-12-25 20:31:15,467] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 20:31:15,468] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
-[2026-12-25 20:31:15,468] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 20:31:15,469] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 20:31:16,357] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 20:31:16,371] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
-[2026-12-25 20:31:16,371] INFO Mega Millions: due (published draw 2026-12-25 at 8:00 PM has happened)
-[2026-12-25 20:31:16,740] INFO Processing state: PA-lottery
-[2026-12-25 20:31:21,331] WARNING [FAIL] Download for PA-lottery: rc=1 msg=[ERROR] Error downloading PA-lottery: 404 Client Error: Not Found for url: https://www.palottery.pa.gov/Custom/feeds/DrawingsData.aspx
-[2026-12-25 20:31:21,332] INFO Processing state: CA-lottery
-[2026-12-25 20:31:22,255] INFO [SUCCESS] Downloaded for CA-lottery
-[2026-12-25 20:31:22,656] INFO [SUCCESS] Extracted for CA-lottery
-[2026-12-25 20:31:22,656] INFO Processing game: Mega Millions for state: CA-lottery
-[2026-12-25 20:31:22,657] INFO Recording extraction: state=CA-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T20:31:16-08:00
-[2026-12-25 20:31:22,659] INFO CA-lottery Mega Millions not counted: nextDraw 2026-12-25 is today, and today's draw has happened (stale page).
-[2026-12-25 20:31:22,659] INFO Processing state: MN-lottery
-[2026-12-25 20:31:23,730] INFO [SUCCESS] Downloaded for MN-lottery
-[2026-12-25 20:31:24,131] INFO [SUCCESS] Extracted for MN-lottery
-[2026-12-25 20:31:24,132] INFO Processing game: Mega Millions for state: MN-lottery
-[2026-12-25 20:31:24,132] INFO Recording extraction: state=MN-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T20:31:16-08:00
-[2026-12-25 20:31:24,134] INFO MN-lottery Mega Millions not counted: jackpot None is not a positive number.
-[2026-12-25 20:31:24,134] INFO Processing state: CT-lottery
-[2026-12-25 20:31:25,656] INFO [SUCCESS] Downloaded for CT-lottery
-[2026-12-25 20:31:26,094] INFO [SUCCESS] Extracted for CT-lottery
-[2026-12-25 20:31:26,094] INFO Processing game: Mega Millions for state: CT-lottery
-[2026-12-25 20:31:26,095] INFO Recording extraction: state=CT-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T20:31:16-08:00
-[2026-12-25 20:31:26,098] INFO CT-lottery Mega Millions not counted: nextDraw 2026-12-25 is today, and today's draw has happened (stale page).
-[2026-12-25 20:31:26,098] INFO Processing state: MS-lottery
-[2026-12-25 20:31:27,090] INFO [SUCCESS] Downloaded for MS-lottery
-[2026-12-25 20:31:27,546] INFO [SUCCESS] Extracted for MS-lottery
-[2026-12-25 20:31:27,546] INFO Processing game: Mega Millions for state: MS-lottery
-[2026-12-25 20:31:27,546] INFO Recording extraction: state=MS-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T20:31:16-08:00
-[2026-12-25 20:31:27,548] INFO MS-lottery Mega Millions not counted: jackpot None is not a positive number.
-[2026-12-25 20:31:27,549] INFO No changes detected. jackpot_estimates.json not updated.
-[2026-12-25 20:31:27,755] INFO automation.log trimmed to last 30 days of entries.
-[2026-12-25 20:46:15,928] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 20:46:15,928] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
-[2026-12-25 20:46:15,928] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 20:46:15,929] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 20:46:16,789] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 20:46:16,802] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
-[2026-12-25 20:46:16,803] INFO Mega Millions: due (published draw 2026-12-25 at 8:00 PM has happened)
-[2026-12-25 20:46:16,810] INFO Processing state: ID-lottery
-[2026-12-25 20:46:18,371] INFO [SUCCESS] Downloaded for ID-lottery
-[2026-12-25 20:46:18,782] INFO [SUCCESS] Extracted for ID-lottery
-[2026-12-25 20:46:18,782] INFO Processing game: Mega Millions for state: ID-lottery
-[2026-12-25 20:46:18,783] INFO Recording extraction: state=ID-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T20:46:16-08:00
-[2026-12-25 20:46:18,785] INFO ID-lottery Mega Millions not counted: nextDraw 2026-12-25 is today, and today's draw has happened (stale page).
-[2026-12-25 20:46:18,785] INFO Processing state: KS-lottery
-[2026-12-25 20:46:19,852] INFO [SUCCESS] Downloaded for KS-lottery
-[2026-12-25 20:46:20,173] INFO [SUCCESS] Extracted for KS-lottery
-[2026-12-25 20:46:20,173] INFO Processing game: Mega Millions for state: KS-lottery
-[2026-12-25 20:46:20,174] INFO Recording extraction: state=KS-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T20:46:16-08:00
-[2026-12-25 20:46:20,176] INFO KS-lottery Mega Millions not counted: nextDraw 2026-12-25 is today, and today's draw has happened (stale page).
-[2026-12-25 20:46:20,176] INFO Processing state: LA-lottery
-[2026-12-25 20:46:21,886] INFO [SUCCESS] Downloaded for LA-lottery
-[2026-12-25 20:46:22,530] INFO [SUCCESS] Extracted for LA-lottery
-[2026-12-25 20:46:22,531] INFO Processing game: Mega Millions for state: LA-lottery
-[2026-12-25 20:46:22,531] INFO Recording extraction: state=LA-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T20:46:16-08:00
-[2026-12-25 20:46:22,533] INFO LA-lottery Mega Millions not counted: cashValue 0.0 is not a positive number.
-[2026-12-25 20:46:22,533] INFO Processing state: MA-lottery
-[2026-12-25 20:46:23,610] INFO [SUCCESS] Downloaded for MA-lottery
-[2026-12-25 20:46:23,963] INFO [SUCCESS] Extracted for MA-lottery
-[2026-12-25 20:46:23,964] INFO Processing game: Mega Millions for state: MA-lottery
-[2026-12-25 20:46:23,964] INFO Recording extraction: state=MA-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T20:46:16-08:00
-[2026-12-25 20:46:23,966] INFO MA-lottery Mega Millions not counted: jackpot None is not a positive number.
-[2026-12-25 20:46:23,966] INFO Processing state: MO-lottery
-[2026-12-25 20:46:25,038] INFO [SUCCESS] Downloaded for MO-lottery
-[2026-12-25 20:46:25,413] INFO [SUCCESS] Extracted for MO-lottery
-[2026-12-25 20:46:25,413] INFO Processing game: Mega Millions for state: MO-lottery
-[2026-12-25 20:46:25,414] INFO Recording extraction: state=MO-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T20:46:16-08:00
-[2026-12-25 20:46:25,416] INFO MO-lottery Mega Millions not counted: jackpot None is not a positive number.
-[2026-12-25 20:46:25,417] INFO No changes detected. jackpot_estimates.json not updated.
-[2026-12-25 20:46:25,485] INFO automation.log trimmed to last 30 days of entries.
-[2026-12-25 21:01:15,913] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 21:01:15,913] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
-[2026-12-25 21:01:15,913] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 21:01:15,914] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 21:01:16,734] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 21:01:16,749] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
-[2026-12-25 21:01:16,749] INFO Mega Millions: due (published draw 2026-12-25 at 8:00 PM has happened)
-[2026-12-25 21:01:16,757] INFO Processing state: NE-lottery
-[2026-12-25 21:01:19,291] INFO [SUCCESS] Downloaded for NE-lottery
-[2026-12-25 21:01:19,675] INFO [SUCCESS] Extracted for NE-lottery
-[2026-12-25 21:01:19,676] INFO Processing game: Mega Millions for state: NE-lottery
-[2026-12-25 21:01:19,676] INFO Recording extraction: state=NE-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:01:16-08:00
-[2026-12-25 21:01:19,679] INFO NE-lottery Mega Millions not counted: nextDraw 2026-12-25 is today, and today's draw has happened (stale page).
-[2026-12-25 21:01:19,679] INFO Processing state: WI-lottery
-[2026-12-25 21:01:22,307] INFO [SUCCESS] Downloaded for WI-lottery
-[2026-12-25 21:01:22,771] INFO [SUCCESS] Extracted for WI-lottery
-[2026-12-25 21:01:22,772] INFO Processing game: Mega Millions for state: WI-lottery
-[2026-12-25 21:01:22,772] INFO Recording extraction: state=WI-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:01:16-08:00
-[2026-12-25 21:01:22,774] INFO WI-lottery Mega Millions not counted: nextDraw 2026-12-25 is today, and today's draw has happened (stale page).
-[2026-12-25 21:01:22,774] INFO Processing state: WY-lottery
-[2026-12-25 21:01:23,913] INFO [SUCCESS] Downloaded for WY-lottery
-[2026-12-25 21:01:24,278] INFO [SUCCESS] Extracted for WY-lottery
-[2026-12-25 21:01:24,278] INFO Processing game: Mega Millions for state: WY-lottery
-[2026-12-25 21:01:24,278] INFO Recording extraction: state=WY-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:01:16-08:00
-[2026-12-25 21:01:24,281] INFO WY-lottery Mega Millions not counted: cashValue None is not a positive number.
-[2026-12-25 21:01:24,281] INFO Processing state: NM-lottery
-[2026-12-25 21:01:25,582] INFO [SUCCESS] Downloaded for NM-lottery
-[2026-12-25 21:01:25,908] INFO [SUCCESS] Extracted for NM-lottery
-[2026-12-25 21:01:25,909] INFO Processing game: Mega Millions for state: NM-lottery
-[2026-12-25 21:01:25,909] INFO Recording extraction: state=NM-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:01:16-08:00
-[2026-12-25 21:01:25,911] INFO NM-lottery Mega Millions not counted: jackpot None is not a positive number.
-[2026-12-25 21:01:25,911] INFO Processing state: OH-lottery
-[2026-12-25 21:01:26,892] INFO [SUCCESS] Downloaded for OH-lottery
-[2026-12-25 21:01:27,254] INFO [SUCCESS] Extracted for OH-lottery
-[2026-12-25 21:01:27,254] INFO Processing game: Mega Millions for state: OH-lottery
-[2026-12-25 21:01:27,255] INFO Recording extraction: state=OH-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:01:16-08:00
-[2026-12-25 21:01:27,256] INFO OH-lottery Mega Millions not counted: jackpot 0.0 is not a positive number.
-[2026-12-25 21:01:27,257] INFO No changes detected. jackpot_estimates.json not updated.
-[2026-12-25 21:01:27,327] INFO automation.log trimmed to last 30 days of entries.
-[2026-12-25 21:16:15,922] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 21:16:15,923] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
-[2026-12-25 21:16:15,923] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 21:16:15,924] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 21:16:17,174] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 21:16:17,188] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
-[2026-12-25 21:16:17,188] INFO Mega Millions: due (published draw 2026-12-25 at 8:00 PM has happened)
-[2026-12-25 21:16:17,196] INFO Processing state: ND-lottery
-[2026-12-25 21:16:28,075] INFO [SUCCESS] Downloaded for ND-lottery
-[2026-12-25 21:16:28,643] INFO [SUCCESS] Extracted for ND-lottery
-[2026-12-25 21:16:28,643] INFO Processing game: Mega Millions for state: ND-lottery
-[2026-12-25 21:16:28,643] INFO Recording extraction: state=ND-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:16:17-08:00
-[2026-12-25 21:16:28,645] INFO ND-lottery Mega Millions not counted: jackpot None is not a positive number.
-[2026-12-25 21:16:28,646] INFO Processing state: TX-lottery
-[2026-12-25 21:16:29,634] INFO [SUCCESS] Downloaded for TX-lottery
-[2026-12-25 21:16:29,996] INFO [SUCCESS] Extracted for TX-lottery
-[2026-12-25 21:16:29,997] INFO Processing game: Mega Millions for state: TX-lottery
-[2026-12-25 21:16:29,997] INFO Recording extraction: state=TX-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:16:17-08:00
-[2026-12-25 21:16:29,999] INFO TX-lottery Mega Millions not counted: nextDraw 2026-12-25 is today, and today's draw has happened (stale page).
-[2026-12-25 21:16:29,999] INFO Processing state: OK-lottery
-[2026-12-25 21:16:31,664] INFO [SUCCESS] Downloaded for OK-lottery
-[2026-12-25 21:16:32,058] INFO [SUCCESS] Extracted for OK-lottery
-[2026-12-25 21:16:32,058] INFO Processing game: Mega Millions for state: OK-lottery
-[2026-12-25 21:16:32,058] INFO Recording extraction: state=OK-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:16:17-08:00
-[2026-12-25 21:16:32,061] INFO OK-lottery Mega Millions not counted: nextDraw 2026-12-25 is today, and today's draw has happened (stale page).
-[2026-12-25 21:16:32,061] INFO Processing state: VA-lottery
-[2026-12-25 21:16:33,398] INFO [SUCCESS] Downloaded for VA-lottery
-[2026-12-25 21:16:33,816] INFO [SUCCESS] Extracted for VA-lottery
-[2026-12-25 21:16:33,817] INFO Processing game: Mega Millions for state: VA-lottery
-[2026-12-25 21:16:33,817] INFO Recording extraction: state=VA-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:16:17-08:00
-[2026-12-25 21:16:33,820] INFO Adding pending set for VA-lottery Mega Millions
-[2026-12-25 21:16:33,820] INFO Adding pending set: game=Mega Millions, state=VA-lottery, timestamp=2026-12-25T21:16:17-08:00
-[2026-12-25 21:16:33,821] INFO VA-lottery Mega Millions held for corroboration.
-[2026-12-25 21:16:33,822] INFO Processing state: NY-lottery
-[2026-12-25 21:16:34,786] INFO [SUCCESS] Downloaded for NY-lottery
-[2026-12-25 21:16:35,122] INFO [SUCCESS] Extracted for NY-lottery
-[2026-12-25 21:16:35,123] INFO Processing game: Mega Millions for state: NY-lottery
-[2026-12-25 21:16:35,123] INFO Recording extraction: state=NY-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:16:17-08:00
-[2026-12-25 21:16:35,125] INFO NY-lottery Mega Millions not counted: jackpot None is not a positive number.
-[2026-12-25 21:16:35,126] INFO No changes detected. jackpot_estimates.json not updated.
-[2026-12-25 21:16:35,196] INFO automation.log trimmed to last 30 days of entries.
-[2026-12-25 21:31:15,928] INFO === Starting automate_lottery_update.py ===
-[2026-12-25 21:31:15,929] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
-[2026-12-25 21:31:15,929] INFO Loaded configs\config.local.yaml: enable_data_repo_push
-[2026-12-25 21:31:15,930] INFO Fetching latest jackpot data from remote repo...
-[2026-12-25 21:31:16,735] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
-[2026-12-25 21:31:16,748] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
-[2026-12-25 21:31:16,748] INFO Mega Millions: due (published draw 2026-12-25 at 8:00 PM has happened)
-[2026-12-25 21:31:16,755] INFO Processing state: WA-lottery
-[2026-12-25 21:31:17,782] INFO [SUCCESS] Downloaded for WA-lottery
-[2026-12-25 21:31:18,120] INFO [SUCCESS] Extracted for WA-lottery
-[2026-12-25 21:31:18,120] INFO Processing game: Mega Millions for state: WA-lottery
-[2026-12-25 21:31:18,121] INFO Recording extraction: state=WA-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:31:16-08:00
-[2026-12-25 21:31:18,123] INFO WA-lottery Mega Millions not counted: jackpot None is not a positive number.
-[2026-12-25 21:31:18,124] INFO Processing state: NC-lottery
-[2026-12-25 21:31:19,256] INFO [SUCCESS] Downloaded for NC-lottery
-[2026-12-25 21:31:19,648] INFO [SUCCESS] Extracted for NC-lottery
-[2026-12-25 21:31:19,648] INFO Processing game: Mega Millions for state: NC-lottery
-[2026-12-25 21:31:19,649] INFO Recording extraction: state=NC-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:31:16-08:00
-[2026-12-25 21:31:19,652] INFO NC-lottery Mega Millions not counted: has no nextDraw.
-[2026-12-25 21:31:19,652] INFO Processing state: CO-lottery
-[2026-12-25 21:31:20,862] INFO [SUCCESS] Downloaded for CO-lottery
-[2026-12-25 21:31:21,254] INFO [SUCCESS] Extracted for CO-lottery
-[2026-12-25 21:31:21,255] INFO Processing game: Mega Millions for state: CO-lottery
-[2026-12-25 21:31:21,255] INFO Recording extraction: state=CO-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:31:16-08:00
-[2026-12-25 21:31:21,257] INFO Adding pending set for CO-lottery Mega Millions
-[2026-12-25 21:31:21,257] INFO Adding pending set: game=Mega Millions, state=CO-lottery, timestamp=2026-12-25T21:31:16-08:00
-[2026-12-25 21:31:21,257] INFO CO-lottery Mega Millions held for corroboration.
-[2026-12-25 21:31:21,259] INFO Processing state: IA-lottery
-[2026-12-25 21:31:22,981] INFO [SUCCESS] Downloaded for IA-lottery
-[2026-12-25 21:31:23,365] INFO [SUCCESS] Extracted for IA-lottery
-[2026-12-25 21:31:23,366] INFO Processing game: Mega Millions for state: IA-lottery
-[2026-12-25 21:31:23,366] INFO Recording extraction: state=IA-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:31:16-08:00
-[2026-12-25 21:31:23,369] INFO IA-lottery Mega Millions not counted: nextDraw 2026-12-25 is today, and today's draw has happened (stale page).
-[2026-12-25 21:31:23,369] INFO Processing state: NJ-lottery
-[2026-12-25 21:31:24,408] INFO [SUCCESS] Downloaded for NJ-lottery
-[2026-12-25 21:31:24,729] INFO [SUCCESS] Extracted for NJ-lottery
-[2026-12-25 21:31:24,730] INFO Processing game: Mega Millions for state: NJ-lottery
-[2026-12-25 21:31:24,730] INFO Recording extraction: state=NJ-lottery, game=Mega Millions, success=True, timestamp=2026-12-25T21:31:16-08:00
-[2026-12-25 21:31:24,733] INFO Adding pending set for NJ-lottery Mega Millions
-[2026-12-25 21:31:24,733] INFO Adding pending set: game=Mega Millions, state=NJ-lottery, timestamp=2026-12-25T21:31:16-08:00
-[2026-12-25 21:31:24,733] INFO NJ-lottery Mega Millions held for corroboration.
-[2026-12-25 21:31:24,733] INFO Marking corroborated for Mega Millions by ['CO-lottery', 'NJ-lottery']
-[2026-12-25 21:31:24,734] INFO Marking corroborated: game=Mega Millions, timestamp=2026-12-25T21:31:16-08:00
-[2026-12-25 21:31:24,734] INFO Corroborated: Mega Millions by ['CO-lottery', 'NJ-lottery']
-[2026-12-25 21:31:24,735] INFO Every due game has been updated. Stopping further processing.
-[2026-12-25 21:31:24,736] INFO Changes detected. Saving jackpot_estimates.json.
-[2026-12-25 21:31:24,738] INFO Copied jackpot_estimates.json to C:\Development\repos\lotto-config\jackpot_estimates.json
-[2026-12-25 21:31:24,738] INFO Copied jackpot_estimates.json to C:\Development\repos\lotto-config\global_settings.json
+[2026-12-26 00:01:15,942] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 00:01:15,942] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 00:01:15,942] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 00:01:15,943] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 00:01:16,785] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 00:01:16,799] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 00:01:16,799] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 00:01:16,799] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 00:16:15,926] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 00:16:15,926] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 00:16:15,926] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 00:16:15,927] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 00:16:17,167] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 00:16:17,180] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 00:16:17,180] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 00:16:17,180] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 00:31:15,925] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 00:31:15,926] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 00:31:15,926] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 00:31:15,927] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 00:31:16,738] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 00:31:16,752] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 00:31:16,752] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 00:31:16,752] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 00:46:15,920] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 00:46:15,920] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 00:46:15,920] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 00:46:15,921] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 00:46:16,736] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 00:46:16,749] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 00:46:16,750] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 00:46:16,750] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 01:01:15,924] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 01:01:15,924] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 01:01:15,924] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 01:01:15,925] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 01:01:17,221] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 01:01:17,234] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 01:01:17,234] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 01:01:17,235] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 01:16:15,919] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 01:16:15,919] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 01:16:15,919] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 01:16:15,920] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 01:16:16,758] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 01:16:16,771] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 01:16:16,771] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 01:16:16,772] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 01:31:15,946] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 01:31:15,947] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 01:31:15,947] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 01:31:15,948] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 01:31:17,236] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 01:31:17,249] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 01:31:17,249] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 01:31:17,250] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 01:46:15,937] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 01:46:15,937] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 01:46:15,937] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 01:46:15,938] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 01:46:16,751] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 01:46:16,766] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 01:46:16,766] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 01:46:16,766] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 02:01:15,909] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 02:01:15,909] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 02:01:15,909] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 02:01:15,910] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 02:01:16,720] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 02:01:16,732] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 02:01:16,732] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 02:01:16,732] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 02:16:15,927] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 02:16:15,927] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 02:16:15,927] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 02:16:15,928] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 02:16:16,777] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 02:16:16,790] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 02:16:16,790] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 02:16:16,790] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 02:31:15,918] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 02:31:15,918] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 02:31:15,918] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 02:31:15,919] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 02:31:16,759] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 02:31:16,773] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 02:31:16,773] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 02:31:16,773] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 02:46:15,914] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 02:46:15,914] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 02:46:15,915] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 02:46:15,915] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 02:46:16,745] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 02:46:16,758] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 02:46:16,758] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 02:46:16,759] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 03:01:15,914] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 03:01:15,914] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 03:01:15,914] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 03:01:15,915] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 03:01:16,782] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 03:01:16,796] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 03:01:16,796] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 03:01:16,797] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 03:16:15,913] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 03:16:15,913] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 03:16:15,913] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 03:16:15,914] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 03:16:16,737] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 03:16:16,751] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 03:16:16,751] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 03:16:16,751] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 03:31:15,914] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 03:31:15,914] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 03:31:15,915] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 03:31:15,915] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 03:31:16,738] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 03:31:16,750] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet)
+[2026-12-26 03:31:16,751] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 03:31:16,751] INFO No game is due. Exiting before downloading anything.
+[2026-12-26 06:00:01,417] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 06:00:01,418] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 06:00:01,418] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 06:00:01,419] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 06:00:02,605] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 06:00:02,619] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 06:00:02,619] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 06:00:02,619] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 07:00:01,960] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 07:00:01,961] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 07:00:01,961] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 07:00:01,962] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 07:00:03,303] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 07:00:03,320] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 07:00:03,320] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 07:00:03,320] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 08:00:01,928] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 08:00:01,928] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 08:00:01,928] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 08:00:01,929] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 08:00:02,907] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 08:00:02,924] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 08:00:02,924] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 08:00:02,924] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 09:00:01,934] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 09:00:01,934] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 09:00:01,934] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 09:00:01,935] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 09:00:02,861] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 09:00:02,876] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 09:00:02,876] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 09:00:02,876] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 10:00:01,934] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 10:00:01,935] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 10:00:01,935] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 10:00:01,936] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 10:00:02,848] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 10:00:02,863] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 10:00:02,863] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 10:00:02,863] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 11:00:01,211] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 11:00:01,211] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 11:00:01,211] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 11:00:01,212] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 11:00:02,142] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 11:00:02,156] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 11:00:02,156] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 11:00:02,156] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 12:00:01,955] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 12:00:01,956] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 12:00:01,956] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 12:00:01,958] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 12:00:03,045] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 12:00:03,060] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 12:00:03,061] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 12:00:03,061] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 13:00:00,970] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 13:00:00,970] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 13:00:00,970] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 13:00:00,971] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 13:00:01,865] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 13:00:01,879] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 13:00:01,879] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 13:00:01,879] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 14:00:03,947] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 14:00:03,947] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 14:00:03,948] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 14:00:03,966] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 14:00:04,984] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 14:00:05,066] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 14:00:05,066] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 14:00:05,067] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 15:00:01,959] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 15:00:01,959] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 15:00:01,959] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 15:00:01,960] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 15:00:03,004] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 15:00:03,016] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 15:00:03,017] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 15:00:03,017] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 16:00:01,950] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 16:00:01,950] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 16:00:01,951] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 16:00:01,952] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 16:00:03,474] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 16:00:03,487] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 16:00:03,487] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 16:00:03,488] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 17:00:01,919] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 17:00:01,920] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 17:00:01,920] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 17:00:01,921] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 17:00:02,800] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 17:00:02,814] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 17:00:02,814] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 17:00:02,814] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 18:00:01,451] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 18:00:01,452] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=True, no_jitter=False
+[2026-12-26 18:00:01,452] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 18:00:01,453] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 18:00:02,383] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 18:00:02,400] INFO Powerball: current (next draw 2026-12-26 at 8:00 PM has not happened yet; jackpot $113M below the $800M watch threshold)
+[2026-12-26 18:00:02,400] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet; jackpot $100M below the $800M watch threshold)
+[2026-12-26 18:00:02,401] INFO No game is due or watching. Exiting before downloading anything.
+[2026-12-26 20:32:48,429] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 20:32:48,430] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 20:32:48,430] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 20:32:48,431] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 20:32:49,246] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 20:32:49,259] INFO Powerball: due (published draw 2026-12-26 at 8:00 PM has happened)
+[2026-12-26 20:32:49,260] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 20:32:49,596] INFO Processing state: PA-lottery
+[2026-12-26 20:32:54,258] WARNING [FAIL] Download for PA-lottery: rc=1 msg=[ERROR] Error downloading PA-lottery: 404 Client Error: Not Found for url: https://www.palottery.pa.gov/Custom/feeds/DrawingsData.aspx
+[2026-12-26 20:32:54,258] INFO Processing state: CA-lottery
+[2026-12-26 20:32:55,219] INFO [SUCCESS] Downloaded for CA-lottery
+[2026-12-26 20:32:55,614] INFO [SUCCESS] Extracted for CA-lottery
+[2026-12-26 20:32:55,615] INFO Processing game: Powerball for state: CA-lottery
+[2026-12-26 20:32:55,615] INFO Recording extraction: state=CA-lottery, game=Powerball, success=True, timestamp=2026-12-26T20:32:49-08:00
+[2026-12-26 20:32:55,619] INFO CA-lottery Powerball not counted: nextDraw 2026-12-26 is today, and today's draw has happened (stale page).
+[2026-12-26 20:32:55,619] INFO Processing state: MN-lottery
+[2026-12-26 20:32:56,614] INFO [SUCCESS] Downloaded for MN-lottery
+[2026-12-26 20:32:57,045] INFO [SUCCESS] Extracted for MN-lottery
+[2026-12-26 20:32:57,046] INFO Processing game: Powerball for state: MN-lottery
+[2026-12-26 20:32:57,046] INFO Recording extraction: state=MN-lottery, game=Powerball, success=True, timestamp=2026-12-26T20:32:49-08:00
+[2026-12-26 20:32:57,048] INFO MN-lottery Powerball not counted: jackpot None is not a positive number.
+[2026-12-26 20:32:57,048] INFO Processing state: CT-lottery
+[2026-12-26 20:32:59,675] INFO [SUCCESS] Downloaded for CT-lottery
+[2026-12-26 20:33:00,105] INFO [SUCCESS] Extracted for CT-lottery
+[2026-12-26 20:33:00,106] INFO Processing game: Powerball for state: CT-lottery
+[2026-12-26 20:33:00,106] INFO Recording extraction: state=CT-lottery, game=Powerball, success=True, timestamp=2026-12-26T20:32:49-08:00
+[2026-12-26 20:33:00,108] INFO Adding pending set for CT-lottery Powerball
+[2026-12-26 20:33:00,109] INFO Adding pending set: game=Powerball, state=CT-lottery, timestamp=2026-12-26T20:32:49-08:00
+[2026-12-26 20:33:00,109] INFO CT-lottery Powerball held for corroboration.
+[2026-12-26 20:33:00,110] INFO Processing state: MS-lottery
+[2026-12-26 20:33:01,190] INFO [SUCCESS] Downloaded for MS-lottery
+[2026-12-26 20:33:01,598] INFO [SUCCESS] Extracted for MS-lottery
+[2026-12-26 20:33:01,599] INFO Processing game: Powerball for state: MS-lottery
+[2026-12-26 20:33:01,599] INFO Recording extraction: state=MS-lottery, game=Powerball, success=True, timestamp=2026-12-26T20:32:49-08:00
+[2026-12-26 20:33:01,601] INFO MS-lottery Powerball not counted: jackpot None is not a positive number.
+[2026-12-26 20:33:01,602] INFO No changes detected. jackpot_estimates.json not updated.
+[2026-12-26 20:33:01,892] INFO automation.log trimmed to last 30 days of entries.
+[2026-12-26 20:47:48,943] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 20:47:48,944] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 20:47:48,944] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 20:47:48,945] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 20:47:49,758] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 20:47:49,771] INFO Powerball: due (published draw 2026-12-26 at 8:00 PM has happened)
+[2026-12-26 20:47:49,772] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 20:47:49,779] INFO Processing state: ID-lottery
+[2026-12-26 20:47:52,123] INFO [SUCCESS] Downloaded for ID-lottery
+[2026-12-26 20:47:52,564] INFO [SUCCESS] Extracted for ID-lottery
+[2026-12-26 20:47:52,565] INFO Processing game: Powerball for state: ID-lottery
+[2026-12-26 20:47:52,565] INFO Recording extraction: state=ID-lottery, game=Powerball, success=True, timestamp=2026-12-26T20:47:49-08:00
+[2026-12-26 20:47:52,567] INFO ID-lottery Powerball not counted: nextDraw 2026-12-26 is today, and today's draw has happened (stale page).
+[2026-12-26 20:47:52,568] INFO Processing state: KS-lottery
+[2026-12-26 20:47:53,627] INFO [SUCCESS] Downloaded for KS-lottery
+[2026-12-26 20:47:53,959] INFO [SUCCESS] Extracted for KS-lottery
+[2026-12-26 20:47:53,959] INFO Processing game: Powerball for state: KS-lottery
+[2026-12-26 20:47:53,960] INFO Recording extraction: state=KS-lottery, game=Powerball, success=True, timestamp=2026-12-26T20:47:49-08:00
+[2026-12-26 20:47:53,962] INFO KS-lottery Powerball not counted: nextDraw 2026-12-26 is today, and today's draw has happened (stale page).
+[2026-12-26 20:47:53,962] INFO Processing state: LA-lottery
+[2026-12-26 20:47:56,266] INFO [SUCCESS] Downloaded for LA-lottery
+[2026-12-26 20:47:56,933] INFO [SUCCESS] Extracted for LA-lottery
+[2026-12-26 20:47:56,933] INFO Processing game: Powerball for state: LA-lottery
+[2026-12-26 20:47:56,933] INFO Recording extraction: state=LA-lottery, game=Powerball, success=True, timestamp=2026-12-26T20:47:49-08:00
+[2026-12-26 20:47:56,935] INFO LA-lottery Powerball not counted: nextDraw 2026-12-26 is today, and today's draw has happened (stale page).
+[2026-12-26 20:47:56,936] INFO Processing state: MA-lottery
+[2026-12-26 20:47:57,950] INFO [SUCCESS] Downloaded for MA-lottery
+[2026-12-26 20:47:58,269] INFO [SUCCESS] Extracted for MA-lottery
+[2026-12-26 20:47:58,269] INFO Processing game: Powerball for state: MA-lottery
+[2026-12-26 20:47:58,269] INFO Recording extraction: state=MA-lottery, game=Powerball, success=True, timestamp=2026-12-26T20:47:49-08:00
+[2026-12-26 20:47:58,273] INFO MA-lottery Powerball not counted: jackpot None is not a positive number.
+[2026-12-26 20:47:58,274] INFO Processing state: MO-lottery
+[2026-12-26 20:47:59,256] INFO [SUCCESS] Downloaded for MO-lottery
+[2026-12-26 20:47:59,630] INFO [SUCCESS] Extracted for MO-lottery
+[2026-12-26 20:47:59,630] INFO Processing game: Powerball for state: MO-lottery
+[2026-12-26 20:47:59,630] INFO Recording extraction: state=MO-lottery, game=Powerball, success=True, timestamp=2026-12-26T20:47:49-08:00
+[2026-12-26 20:47:59,633] INFO MO-lottery Powerball not counted: jackpot None is not a positive number.
+[2026-12-26 20:47:59,633] INFO No changes detected. jackpot_estimates.json not updated.
+[2026-12-26 20:47:59,704] INFO automation.log trimmed to last 30 days of entries.
+[2026-12-26 21:02:48,953] INFO === Starting automate_lottery_update.py ===
+[2026-12-26 21:02:48,953] INFO Args: force=False, dry_run=False, log_level=INFO, push_only=False, no_fetch=False, raise_check=False, no_jitter=False
+[2026-12-26 21:02:48,953] INFO Loaded configs\config.local.yaml: enable_data_repo_push
+[2026-12-26 21:02:48,954] INFO Fetching latest jackpot data from remote repo...
+[2026-12-26 21:02:49,776] INFO Copied C:\Development\repos\lotto-config\jackpot_estimates.json to working folder as jackpot_estimates.json
+[2026-12-26 21:02:49,794] INFO Powerball: due (published draw 2026-12-26 at 8:00 PM has happened)
+[2026-12-26 21:02:49,794] INFO Mega Millions: current (next draw 2026-12-29 at 8:00 PM has not happened yet)
+[2026-12-26 21:02:49,803] INFO Processing state: NE-lottery
+[2026-12-26 21:02:52,372] INFO [SUCCESS] Downloaded for NE-lottery
+[2026-12-26 21:02:52,738] INFO [SUCCESS] Extracted for NE-lottery
+[2026-12-26 21:02:52,738] INFO Processing game: Powerball for state: NE-lottery
+[2026-12-26 21:02:52,739] INFO Recording extraction: state=NE-lottery, game=Powerball, success=True, timestamp=2026-12-26T21:02:49-08:00
+[2026-12-26 21:02:52,741] INFO NE-lottery Powerball not counted: nextDraw 2026-12-26 is today, and today's draw has happened (stale page).
+[2026-12-26 21:02:52,741] INFO Processing state: WI-lottery
+[2026-12-26 21:02:56,190] INFO [SUCCESS] Downloaded for WI-lottery
+[2026-12-26 21:02:56,633] INFO [SUCCESS] Extracted for WI-lottery
+[2026-12-26 21:02:56,634] INFO Processing game: Powerball for state: WI-lottery
+[2026-12-26 21:02:56,634] INFO Recording extraction: state=WI-lottery, game=Powerball, success=True, timestamp=2026-12-26T21:02:49-08:00
+[2026-12-26 21:02:56,636] INFO Adding pending set for WI-lottery Powerball
+[2026-12-26 21:02:56,637] INFO Adding pending set: game=Powerball, state=WI-lottery, timestamp=2026-12-26T21:02:49-08:00
+[2026-12-26 21:02:56,637] INFO WI-lottery Powerball held for corroboration.
+[2026-12-26 21:02:56,638] INFO Processing state: WY-lottery
+[2026-12-26 21:02:57,615] INFO [SUCCESS] Downloaded for WY-lottery
+[2026-12-26 21:02:57,960] INFO [SUCCESS] Extracted for WY-lottery
+[2026-12-26 21:02:57,961] INFO Processing game: Powerball for state: WY-lottery
+[2026-12-26 21:02:57,961] INFO Recording extraction: state=WY-lottery, game=Powerball, success=True, timestamp=2026-12-26T21:02:49-08:00
+[2026-12-26 21:02:57,963] INFO WY-lottery Powerball not counted: cashValue None is not a positive number.
+[2026-12-26 21:02:57,963] INFO Processing state: NM-lottery
+[2026-12-26 21:02:59,990] INFO [SUCCESS] Downloaded for NM-lottery
+[2026-12-26 21:03:00,337] INFO [SUCCESS] Extracted for NM-lottery
+[2026-12-26 21:03:00,338] INFO Processing game: Powerball for state: NM-lottery
+[2026-12-26 21:03:00,338] INFO Recording extraction: state=NM-lottery, game=Powerball, success=True, timestamp=2026-12-26T21:02:49-08:00
+[2026-12-26 21:03:00,342] INFO Adding pending set for NM-lottery Powerball
+[2026-12-26 21:03:00,342] INFO Adding pending set: game=Powerball, state=NM-lottery, timestamp=2026-12-26T21:02:49-08:00
+[2026-12-26 21:03:00,342] INFO NM-lottery Powerball held for corroboration.
+[2026-12-26 21:03:00,342] INFO Marking corroborated for Powerball by ['WI-lottery', 'NM-lottery']
+[2026-12-26 21:03:00,343] INFO Marking corroborated: game=Powerball, timestamp=2026-12-26T21:02:49-08:00
+[2026-12-26 21:03:00,343] INFO Corroborated: Powerball by ['WI-lottery', 'NM-lottery']
+[2026-12-26 21:03:00,344] INFO Every due game has been updated. Stopping further processing.
+[2026-12-26 21:03:00,345] INFO Changes detected. Saving jackpot_estimates.json.
+[2026-12-26 21:03:00,346] INFO Copied jackpot_estimates.json to C:\Development\repos\lotto-config\jackpot_estimates.json
+[2026-12-26 21:03:00,346] INFO Copied jackpot_estimates.json to C:\Development\repos\lotto-config\global_settings.json
