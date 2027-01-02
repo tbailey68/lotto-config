@@ -9,10 +9,10 @@
     },
     {
       "name": "Mega Millions",
-      "jackpot": 110000000.0,
-      "cashValue": 45300000.0,
-      "nextDraw": "2027-01-01",
-      "lastUpdated": "2026-12-30T05:34:21Z"
+      "jackpot": 125000000.0,
+      "cashValue": 50500000.0,
+      "nextDraw": "2027-01-05",
+      "lastUpdated": "2027-01-02T05:47:37Z"
     }
   ]
 }
